@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hope Orphanage - Donation Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #c458c4;
+        }
+
+        header {
+            background-color: #ff7675;
+            color: rgb(24, 195, 238);
+            text-align: center;
+            padding: 20px;
+        }
+
+        header img {
+            width: 120px;
+            border-radius: 50%;
+        }
+
+        nav {
+            background-color: #61eef3;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: rgb(235, 128, 245);
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        main {
+            display: flex;
+            padding: 20px;
+        }
+
+        section {
+            flex: 2;
+            background-color: #ffeaa7;
+            padding: 20px;
+            margin-right: 15px;
+            border-radius: 10px;
+        }
+
+        article {
+            background-color: white;
+            padding: 15px;
+            margin-top: 15px;
+            border-left: 5px solid #ff7675;
+            border-radius: 5px;
+        }
+
+        article img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #55efc4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        aside img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #2d3436;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        button {
+            background-color: #d63031;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e155a2;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="pic2.jpg" alt="Orphanage Logo">
+    <h1>Hope Orphanage</h1>
+    <p>Together We Can Make a Difference 💕</p>
+</header>
+
+<nav>
+    <a href="">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Donate</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+
+<section>
+    <h2>Support Our Children</h2>
+    <p>Your <mark>donation</mark> helps provide food, education, and shelter.</p>
+
+    <article>
+        <h3>Our Children</h3>
+        <img src="https://images.unsplash.com/photo-1617878227827-8360231f7f03?q=80&w=1556&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Children smiling">
+        <p>An Orphanage is not just a shelter;it  is a place where hope finds a home.</p>
+    </article>
+
+    <article>
+        <h3>Make a Donation</h3>
+        <img src= "data:image/jpeg;base64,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"Helping hands">
+        
+        <form>
+            <label>Your Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Donation Amount (₹):</label>
+            <input type="number" placeholder="Enter amount">
+
+            <button type="submit">Donate Now</button>
+        </form>
+    </article>
+</section>
+
+<aside>
+    <h3>Our Home</h3>
+    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754" alt="Orphanage building">
+
+    <h3>Contact Information</h3>
+    <p>Email: hopeorphanage@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+
+    <h3>Visit Us</h3>
+    <p>R.S.puram, coimbatore, Tamil Nadu</p>
+    <p><time>Open: 9:00 AM – 5:00 PM</time></p>
+</aside>
+
+</main>
+
+<footer>
+    <p>© 2026 Hope Orphanage | All Donations Are Tax Deductible</p>
+</footer>
+
+</body>
+</>
